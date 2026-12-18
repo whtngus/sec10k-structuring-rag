@@ -1,0 +1,15 @@
+{
+ "setting": "sllm_local",
+ "mode": "matched",
+ "args": {
+  "mode": "matched",
+  "setting": "sllm_local",
+  "cap": 20,
+  "s1": "on",
+  "val": false,
+  "max_q": null
+ },
+ "n_q": 799,
+ "total_sec": 4029.4,
+ "finished": "2026-11-29 23:28:13"
+}

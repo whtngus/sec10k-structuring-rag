@@ -1,0 +1,8 @@
+{
+ "setting": "sllm_local",
+ "mode": "valsweep",
+ "run": null,
+ "n_q": 431,
+ "total_sec": 7429.7,
+ "finished": "2026-11-29 03:06:22"
+}

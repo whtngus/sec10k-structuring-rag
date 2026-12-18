@@ -1,0 +1,10 @@
+{
+ "setting": "sllm_gemini",
+ "mode": "lar",
+ "n_q": 799,
+ "total_sec": 1293.7,
+ "config": "config_sllm_gemini",
+ "lar_model": "gemini-3.1-flash-lite-preview",
+ "device": "cuda",
+ "finished": "2026-11-28 06:08:35"
+}

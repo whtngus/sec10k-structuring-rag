@@ -1,0 +1,8 @@
+{
+ "setting": "llm_local",
+ "mode": "rescore",
+ "run": "e62a84f05d9b8905",
+ "n_q": 2800,
+ "total_sec": 9834.6,
+ "finished": "2026-11-29 03:30:32"
+}

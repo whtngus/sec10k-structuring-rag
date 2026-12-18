@@ -1,0 +1,10 @@
+{
+ "setting": "sllm_local",
+ "mode": "fdr",
+ "n_q": 799,
+ "total_sec": 292.4,
+ "config": "config_sllm_local",
+ "lar_model": null,
+ "device": "cuda",
+ "finished": "2026-11-28 05:45:39"
+}

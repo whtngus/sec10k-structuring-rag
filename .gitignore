@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.env
+data/*
+!data/README.md
+!data/company_tickers.json
+!data/qa_validation_v3_moved_llm_check_hc/
+!data/qa_out_8_claude_check_hc/
+cache/
+results/*
+!results/paper/
+results/paper/*.log
+paper/analysis/out/
+*.log
+# generated tables and figures
+paper/*.tex
+paper/*.pdf
+paper/figures/*.pdf
+paper/figures/*.png

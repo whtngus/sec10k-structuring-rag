@@ -1,0 +1,15 @@
+{
+ "setting": "sllm_local",
+ "mode": "htsr",
+ "args": {
+  "mode": "htsr",
+  "setting": "sllm_local",
+  "cap": 60,
+  "s1": "off",
+  "val": true,
+  "max_q": null
+ },
+ "n_q": 431,
+ "total_sec": 243.9,
+ "finished": "2026-11-29 23:38:39"
+}

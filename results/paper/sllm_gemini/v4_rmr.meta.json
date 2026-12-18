@@ -1,0 +1,8 @@
+{
+ "setting": "sllm_gemini",
+ "mode": "rmr",
+ "run": null,
+ "n_q": 799,
+ "total_sec": 1148.8,
+ "finished": "2026-11-29 03:51:37"
+}

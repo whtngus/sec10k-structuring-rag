@@ -1,0 +1,8 @@
+{
+ "setting": "llm_gemini",
+ "mode": "rmr",
+ "run": null,
+ "n_q": 2800,
+ "total_sec": 2053.3,
+ "finished": "2026-11-29 20:55:11"
+}

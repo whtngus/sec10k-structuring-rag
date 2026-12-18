@@ -1,0 +1,12 @@
+{
+ "gpu": "NVIDIA GeForce RTX 3090 Ti, 4962 MiB, 0 %",
+ "torch": "2.5.1+cu121",
+ "cuda": "12.1",
+ "bm25_index_build_sec": 80.2,
+ "n_questions": 100,
+ "reps": 3,
+ "htsr": {
+  "cap": 20,
+  "s1": "off"
+ }
+}

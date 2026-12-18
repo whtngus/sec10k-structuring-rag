@@ -1,0 +1,8 @@
+{
+ "setting": "sllm_local",
+ "mode": "bm25",
+ "run": null,
+ "n_q": 799,
+ "total_sec": 2575.7,
+ "finished": "2026-11-29 01:00:14"
+}

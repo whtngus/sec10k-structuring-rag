@@ -1,0 +1,8 @@
+{
+ "setting": "sllm_gemini",
+ "mode": "rescore",
+ "run": "bb80d6817535baee",
+ "n_q": 799,
+ "total_sec": 1991.8,
+ "finished": "2026-11-29 02:01:19"
+}

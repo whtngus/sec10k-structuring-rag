@@ -1,0 +1,473 @@
+{
+ "xbrl": {
+  "n_filings": 30,
+  "totals": {
+   "raw": 27812,
+   "stored": 18466,
+   "exact": 18268,
+   "raw_keys": 27675,
+   "stored_keys": 18365,
+   "key_match": 18170,
+   "value_ok": 18170,
+   "unit_ok": 18170,
+   "raw_nonnum": 3759,
+   "stored_nonnum": 5054,
+   "nonnum_match": 1419
+  },
+  "recall_exact": 0.6568387746296562,
+  "precision_exact": 0.9892775912487816,
+  "key_recall": 0.6565492321589883,
+  "key_precision": 0.9893819765858971,
+  "value_agreement": 1.0,
+  "unit_agreement": 1.0,
+  "nonnumeric_recall": 0.37749401436552277,
+  "per_filing": [
+   {
+    "acc": "0001091667-17-000030",
+    "missing": true
+   },
+   {
+    "acc": "0001193125-16-662209",
+    "missing": true
+   },
+   {
+    "acc": "0000050863-17-000012",
+    "missing": true
+   },
+   {
+    "acc": "0000883241-17-000014",
+    "missing": true
+   },
+   {
+    "acc": "0001442145-18-000008",
+    "missing": true
+   },
+   {
+    "acc": "0001418135-18-000006",
+    "missing": true
+   },
+   {
+    "acc": "0001166691-19-000005",
+    "missing": true
+   },
+   {
+    "acc": "0001035267-19-000012",
+    "missing": true
+   },
+   {
+    "acc": "0001437107-19-000013",
+    "missing": true
+   },
+   {
+    "acc": "0001065280-20-000040",
+    "raw": 755,
+    "stored": 0,
+    "exact": 0,
+    "raw_keys": 737,
+    "stored_keys": 0,
+    "key_match": 0,
+    "value_ok": 0,
+    "unit_ok": 0,
+    "raw_nonnum": 96,
+    "stored_nonnum": 206,
+    "nonnum_match": 0
+   },
+   {
+    "acc": "0001564590-20-004679",
+    "raw": 935,
+    "stored": 0,
+    "exact": 0,
+    "raw_keys": 925,
+    "stored_keys": 0,
+    "key_match": 0,
+    "value_ok": 0,
+    "unit_ok": 0,
+    "raw_nonnum": 144,
+    "stored_nonnum": 238,
+    "nonnum_match": 0
+   },
+   {
+    "acc": "0000829224-19-000051",
+    "raw": 1674,
+    "stored": 0,
+    "exact": 0,
+    "raw_keys": 1674,
+    "stored_keys": 0,
+    "key_match": 0,
+    "value_ok": 0,
+    "unit_ok": 0,
+    "raw_nonnum": 154,
+    "stored_nonnum": 662,
+    "nonnum_match": 0
+   },
+   {
+    "acc": "0001437107-21-000018",
+    "raw": 2118,
+    "stored": 0,
+    "exact": 0,
+    "raw_keys": 2115,
+    "stored_keys": 0,
+    "key_match": 0,
+    "value_ok": 0,
+    "unit_ok": 0,
+    "raw_nonnum": 228,
+    "stored_nonnum": 816,
+    "nonnum_match": 0
+   },
+   {
+    "acc": "0000723254-20-000025",
+    "raw": 1348,
+    "stored": 0,
+    "exact": 0,
+    "raw_keys": 1344,
+    "stored_keys": 0,
+    "key_match": 0,
+    "value_ok": 0,
+    "unit_ok": 0,
+    "raw_nonnum": 145,
+    "stored_nonnum": 388,
+    "nonnum_match": 0
+   },
+   {
+    "acc": "0000909832-20-000017",
+    "raw": 968,
+    "stored": 0,
+    "exact": 0,
+    "raw_keys": 968,
+    "stored_keys": 0,
+    "key_match": 0,
+    "value_ok": 0,
+    "unit_ok": 0,
+    "raw_nonnum": 126,
+    "stored_nonnum": 228,
+    "nonnum_match": 0
+   },
+   {
+    "acc": "0000723125-21-000065",
+    "raw": 1334,
+    "stored": 1321,
+    "exact": 1308,
+    "raw_keys": 1334,
+    "stored_keys": 1321,
+    "key_match": 1308,
+    "value_ok": 1308,
+    "unit_ok": 1308,
+    "raw_nonnum": 178,
+    "stored_nonnum": 118,
+    "nonnum_match": 90
+   },
+   {
+    "acc": "0000318154-22-000010",
+    "raw": 1632,
+    "stored": 1593,
+    "exact": 1563,
+    "raw_keys": 1624,
+    "stored_keys": 1585,
+    "key_match": 1555,
+    "value_ok": 1555,
+    "unit_ok": 1555,
+    "raw_nonnum": 170,
+    "stored_nonnum": 157,
+    "nonnum_match": 51
+   },
+   {
+    "acc": "0001564590-22-006237",
+    "raw": 2016,
+    "stored": 2001,
+    "exact": 1986,
+    "raw_keys": 2016,
+    "stored_keys": 2001,
+    "key_match": 1986,
+    "value_ok": 1986,
+    "unit_ok": 1986,
+    "raw_nonnum": 209,
+    "stored_nonnum": 149,
+    "nonnum_match": 79
+   },
+   {
+    "acc": "0000875320-23-000007",
+    "raw": 1248,
+    "stored": 1207,
+    "exact": 1195,
+    "raw_keys": 1244,
+    "stored_keys": 1203,
+    "key_match": 1191,
+    "value_ok": 1191,
+    "unit_ok": 1191,
+    "raw_nonnum": 184,
+    "stored_nonnum": 151,
+    "nonnum_match": 98
+   },
+   {
+    "acc": "0001413447-23-000006",
+    "raw": 1446,
+    "stored": 1395,
+    "exact": 1391,
+    "raw_keys": 1444,
+    "stored_keys": 1393,
+    "key_match": 1389,
+    "value_ok": 1389,
+    "unit_ok": 1389,
+    "raw_nonnum": 199,
+    "stored_nonnum": 152,
+    "nonnum_match": 93
+   },
+   {
+    "acc": "0001713683-22-000081",
+    "raw": 1235,
+    "stored": 1213,
+    "exact": 1204,
+    "raw_keys": 1208,
+    "stored_keys": 1186,
+    "key_match": 1178,
+    "value_ok": 1178,
+    "unit_ok": 1178,
+    "raw_nonnum": 174,
+    "stored_nonnum": 132,
+    "nonnum_match": 100
+   },
+   {
+    "acc": "0001559720-24-000006",
+    "raw": 1222,
+    "stored": 1183,
+    "exact": 1173,
+    "raw_keys": 1220,
+    "stored_keys": 1181,
+    "key_match": 1171,
+    "value_ok": 1171,
+    "unit_ok": 1171,
+    "raw_nonnum": 168,
+    "stored_nonnum": 132,
+    "nonnum_match": 81
+   },
+   {
+    "acc": "0000723254-23-000025",
+    "raw": 1211,
+    "stored": 1126,
+    "exact": 1123,
+    "raw_keys": 1210,
+    "stored_keys": 1125,
+    "key_match": 1122,
+    "value_ok": 1122,
+    "unit_ok": 1122,
+    "raw_nonnum": 152,
+    "stored_nonnum": 186,
+    "nonnum_match": 98
+   },
+   {
+    "acc": "0000950170-23-032988",
+    "raw": 993,
+    "stored": 981,
+    "exact": 941,
+    "raw_keys": 992,
+    "stored_keys": 980,
+    "key_match": 941,
+    "value_ok": 941,
+    "unit_ok": 941,
+    "raw_nonnum": 221,
+    "stored_nonnum": 195,
+    "nonnum_match": 142
+   },
+   {
+    "acc": "0000318154-25-000010",
+    "raw": 1695,
+    "stored": 1657,
+    "exact": 1639,
+    "raw_keys": 1688,
+    "stored_keys": 1650,
+    "key_match": 1632,
+    "value_ok": 1632,
+    "unit_ok": 1632,
+    "raw_nonnum": 186,
+    "stored_nonnum": 156,
+    "nonnum_match": 98
+   },
+   {
+    "acc": "0001751008-25-000018",
+    "raw": 1099,
+    "stored": 0,
+    "exact": 0,
+    "raw_keys": 1098,
+    "stored_keys": 0,
+    "key_match": 0,
+    "value_ok": 0,
+    "unit_ok": 0,
+    "raw_nonnum": 212,
+    "stored_nonnum": 350,
+    "nonnum_match": 0
+   },
+   {
+    "acc": "0000104169-24-000056",
+    "raw": 1105,
+    "stored": 1087,
+    "exact": 1076,
+    "raw_keys": 1089,
+    "stored_keys": 1071,
+    "key_match": 1060,
+    "value_ok": 1060,
+    "unit_ok": 1060,
+    "raw_nonnum": 174,
+    "stored_nonnum": 130,
+    "nonnum_match": 99
+   },
+   {
+    "acc": "0001075531-26-000009",
+    "raw": 1391,
+    "stored": 1370,
+    "exact": 1367,
+    "raw_keys": 1388,
+    "stored_keys": 1367,
+    "key_match": 1364,
+    "value_ok": 1364,
+    "unit_ok": 1364,
+    "raw_nonnum": 235,
+    "stored_nonnum": 176,
+    "nonnum_match": 148
+   },
+   {
+    "acc": "0001535527-25-000009",
+    "raw": 1062,
+    "stored": 1045,
+    "exact": 1030,
+    "raw_keys": 1047,
+    "stored_keys": 1030,
+    "key_match": 1016,
+    "value_ok": 1016,
+    "unit_ok": 1016,
+    "raw_nonnum": 212,
+    "stored_nonnum": 168,
+    "nonnum_match": 133
+   },
+   {
+    "acc": "0001628280-26-007497",
+    "raw": 1325,
+    "stored": 1287,
+    "exact": 1272,
+    "raw_keys": 1310,
+    "stored_keys": 1272,
+    "key_match": 1257,
+    "value_ok": 1257,
+    "unit_ok": 1257,
+    "raw_nonnum": 192,
+    "stored_nonnum": 164,
+    "nonnum_match": 109
+   }
+  ]
+ },
+ "text": {
+  "anchors_checked": 1674,
+  "anchors_preserved": 1674,
+  "anchor_preservation": 1.0,
+  "questions": 799,
+  "questions_all_anchors_in_sdc": 1.0,
+  "item_coverage": {
+   "Item 1": 0.9989047097480832,
+   "Item 1A": 1.0,
+   "Item 7": 0.9989047097480832,
+   "Item 8 / financial statements": 0.22343921139101863
+  },
+  "n_filings_items": 913,
+  "item_ids_top": [
+   [
+    "item_2",
+    913
+   ],
+   [
+    "item_3",
+    913
+   ],
+   [
+    "item_1a",
+    913
+   ],
+   [
+    "item_7a",
+    913
+   ],
+   [
+    "item_7",
+    912
+   ],
+   [
+    "item_15",
+    912
+   ],
+   [
+    "item_1",
+    912
+   ],
+   [
+    "item_13",
+    912
+   ],
+   [
+    "item_14",
+    912
+   ],
+   [
+    "item_10",
+    912
+   ],
+   [
+    "item_11",
+    912
+   ],
+   [
+    "item_9a",
+    912
+   ],
+   [
+    "item_12",
+    912
+   ],
+   [
+    "item_8",
+    911
+   ],
+   [
+    "item_5",
+    911
+   ],
+   [
+    "item_9b",
+    900
+   ],
+   [
+    "item_4",
+    899
+   ],
+   [
+    "item_1b",
+    893
+   ],
+   [
+    "item_9",
+    893
+   ],
+   [
+    "item_6",
+    874
+   ],
+   [
+    "signatures",
+    809
+   ],
+   [
+    "item_16",
+    711
+   ],
+   [
+    "item_9c",
+    439
+   ],
+   [
+    "item_1c",
+    254
+   ],
+   [
+    "financial_statements",
+    204
+   ]
+  ]
+ }
+}

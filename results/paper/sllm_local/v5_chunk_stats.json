@@ -1,0 +1,30 @@
+{
+ "args": {
+  "cap": 20,
+  "s1": "off",
+  "max_q": null
+ },
+ "stats": {
+  "1000": {
+   "n_chunks_cft": 467474,
+   "n_chunks_sdc": 477991,
+   "build_sec": 5224,
+   "mean_tokens": 255.43233333333333,
+   "share_over_510_tokens": 0.014
+  },
+  "2000": {
+   "n_chunks_cft": 233885,
+   "n_chunks_sdc": 245406,
+   "build_sec": 23,
+   "mean_tokens": 489.19933333333336,
+   "share_over_510_tokens": 0.31233333333333335
+  },
+  "4000": {
+   "n_chunks_cft": 117093,
+   "n_chunks_sdc": 129724,
+   "build_sec": 4446,
+   "mean_tokens": 934.9516666666667,
+   "share_over_510_tokens": 0.894
+  }
+ }
+}

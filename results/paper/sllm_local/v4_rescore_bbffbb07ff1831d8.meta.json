@@ -1,0 +1,8 @@
+{
+ "setting": "sllm_local",
+ "mode": "rescore",
+ "run": "bbffbb07ff1831d8",
+ "n_q": 799,
+ "total_sec": 1459.0,
+ "finished": "2026-11-29 00:01:05"
+}

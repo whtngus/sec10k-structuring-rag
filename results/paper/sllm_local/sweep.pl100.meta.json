@@ -1,0 +1,10 @@
+{
+ "setting": "sllm_local",
+ "mode": "sweep",
+ "n_q": 400,
+ "total_sec": 9957.4,
+ "config": "config_sllm_local",
+ "lar_model": null,
+ "device": "cuda",
+ "finished": "2026-11-28 08:55:36"
+}
